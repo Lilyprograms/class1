@@ -22,10 +22,9 @@
 .hero {
   display: flex;
   align-items: center;
-}
-.hero_content {
   padding: 0 100px;
 }
+
 .hero_content h2 {
   font-size: 70px;
   margin-bottom: 20px;
@@ -47,8 +46,12 @@
 .hero_image {
   width: 50%;
 }
+.hero_image {
+  display: flex;
+  gap: 20px;
+}
 .hero_image img {
-  width: 100%;
+  width: 50%;
   height: 500px;
   object-fit: cover;
 }
